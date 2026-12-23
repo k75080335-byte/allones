@@ -10,9 +10,9 @@
 .loader.done{opacity:0;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.loader .g{-webkit-mask:none;mask:none}}
 
-#gl{position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;z-index:0;background:var(--hanji)}
+#gl{position:absolute;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:0;background:var(--hanji)}
 .hero{position:relative;height:300vh;height:300svh;z-index:1}
-.hero-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.hero-pin{position:sticky;top:0;height:100vh;height:100svh}
 .hero-static{position:absolute;inset:0;display:none;background:var(--hanji)}
 .hero-static .band{position:absolute;left:0;right:0;bottom:0;height:min(56vh,42.4vw);background:url(../img/fx/band.webp) 50% 100%/cover no-repeat}
 .hero-static .g{position:absolute;left:50%;top:21vh;width:min(36vh,40vw);aspect-ratio:1;transform:translateX(-50%);background:url(../img/fx/gyeol.webp) center/contain no-repeat}
@@ -56,7 +56,7 @@ main.after{position:relative;z-index:2;background:var(--hanji)}
 .lineup .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .row{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,2vw,40px);margin-top:6vh;height:min(78vh,64vw)}
 .row a{position:relative;height:calc(var(--h) * 1%);display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.row a img{height:100%;width:auto;filter:drop-shadow(0 18px 18px rgba(18,22,28,.18))}
+.row a img{height:100%;width:auto;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 18px 18px rgba(18,22,28,.18))}
 .row a:hover,.row a:focus-visible{transform:translateY(-10px)}
 .row a .lb{position:absolute;left:50%;top:-34px;transform:translateX(-50%);white-space:nowrap;text-align:center;font-size:13px;line-height:1.2;opacity:.0;transition:opacity .4s}
 .row a .lb b{display:block;font-family:var(--f-kr);font-weight:400;font-size:17px}
@@ -79,6 +79,6 @@ main.after{position:relative;z-index:2;background:var(--hanji)}
 .dgrid .cap i{font-style:normal;color:var(--teal)}
 @media (max-width:760px){
   .about{grid-template-columns:1fr;gap:56px}
-  .row{height:min(62vh,96vw);gap:2px}
+  .row{height:min(62vh,72vw);gap:2px}
   .dgrid{grid-template-columns:1fr 1fr}
 }

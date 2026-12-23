@@ -66,3 +66,5 @@ body.room-open{overflow:hidden}.room-status{min-height:25px;color:var(--sub-d);f
 .items{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px;color:var(--sub)}.items b{font-family:var(--f-mono);font-weight:400;color:#1F6F69;margin-right:5px;font-size:12px}
 .fit-stage img.swap{animation:wipe .7s cubic-bezier(.6,0,.2,1)}@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 .fit-stage .scan{position:absolute;left:14%;right:14%;height:2px;background:var(--teal);top:0;opacity:0;pointer-events:none}.fit-stage.swapping .scan{animation:scan .7s cubic-bezier(.6,0,.2,1)}@keyframes scan{0%{top:0;opacity:1}100%{top:100%;opacity:0}}
+/* 안내 문구: 마우스가 있을 때와 손으로 누를 때를 나눈다 (members.js 의 hoverable 과 같은 조건) */
+.if-mouse{display:none}@media (hover:hover) and (pointer:fine){.if-mouse{display:inline}.if-touch{display:none}}

@@ -31,7 +31,7 @@ document.addEventListener('click', e => {
 });
 addEventListener('pageshow', e => { if (e.persisted) door.classList.remove('cover'); });
 
-(function(){const hero=document.querySelector('.hero');const f=()=>{const lim=hero?hero.offsetTop+hero.offsetHeight-80:innerHeight*.6;document.body.classList.toggle('scrolled',scrollY>lim)};addEventListener('scroll',f,{passive:true});f()})();
+(function(){const hero=document.querySelector('.hero');const f=()=>{const lim=hero?hero.offsetTop+hero.offsetHeight-innerHeight+24:24;document.body.classList.toggle('scrolled',scrollY>lim)};addEventListener('scroll',f,{passive:true});f()})();
 
 /* 큰 글자 맞추기: 화면 폭에 꽉 차되 잘리지 않게 */
 function fitBig(){ document.querySelectorAll('.fbig').forEach(f => { f.style.fontSize = '100px'; const w = f.scrollWidth || 1; f.style.fontSize = Math.floor(100 * f.clientWidth * .98 / w) + 'px'; }); }
